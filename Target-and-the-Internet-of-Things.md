@@ -23,65 +23,69 @@ As a first step visit the [Alexa Skill Set](https://developer.amazon.com/alexa-s
 ![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/public/images/intent_schema.png)
 
 Here is what our sample schema looks like:
-`{`
-  `"intents": [`
-    `{`
-      `"intent": "UpdateOfferContent",`
-      `"slots": [`
-        `{`
-          `"name": "content",`
-          `"type": "AMAZON.LITERAL"`
-        `}`
-      `]`
-    `},`
-    `{`
-      `"intent": "UpdateOffer",`
-      `"slots": [`
-        `{`
-          `"name": "name",`
-          `"type": "AMAZON.LITERAL"`
-        `},`
-        `{`
-          `"name": "content",`
-          `"type": "AMAZON.LITERAL"`
-        `}`
-      `]`
-    `},`
-    `{`
-      `"intent": "GetContent"`
-    `},`
-    `{`
-      `"intent": "SayHello"`
-    `},`
-    `{`
-      `"intent": "Reset"`
-    `},`
-    `{`
-      `"intent": "IotSlide"`
-    `}`
-  `]`
-`}`
+<code>
+{
+  "intents": [
+    {
+      "intent": "UpdateOfferContent",
+      "slots": [
+        {
+          "name": "content",
+          "type": "AMAZON.LITERAL"
+        }
+      ]
+    },
+    {
+      "intent": "UpdateOffer",
+      "slots": [
+        {
+          "name": "name",
+          "type": "AMAZON.LITERAL"
+        },
+        {
+          "name": "content",
+          "type": "AMAZON.LITERAL"
+        }
+      ]
+    },
+    {
+      "intent": "GetContent"
+    },
+    {
+      "intent": "SayHello"
+    },
+    {
+      "intent": "Reset"
+    },
+    {
+      "intent": "IotSlide"
+    }
+  ]
+}
+</code>
 
 * Step 5: Set up the Utterances to map the intent to a phrase to trigger it
 ![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/public/images/utterances.png)
 
 ## 
 
-`GetContent give me the content`
-`GetContent what's the content`
-`GetContent tell me the conent`
-`GetContent get the conent`
-`GetContent get M box content`
-`GetContent serve M box request`
-`GetContent serve M box`
-`SayHello say hi`
-`SayHello say hello`
-`SayHello say welcome`
-`Reset reset`
-`Reset flush`
-`IotSlide show the I O T slide`
-`IotSlide show an I O T slide`
-`IotSlide show the slide`
+<code>
+GetContent give me the content
+GetContent what's the content
+GetContent tell me the conent
+GetContent get the conent
+GetContent get M box content
+GetContent serve M box request
+GetContent serve M box
+SayHello say hi
+SayHello say hello
+SayHello say welcome
+Reset reset
+Reset flush
+IotSlide show the I O T slide
+IotSlide show an I O T slide
+IotSlide show the slide
+</code>
 
 * Step 6: Create a endpoint like Amazon Lambda that is going to service the actual request
 ![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/public/images/service_endpoint.png)
