@@ -1,0 +1,1 @@
+## Wiki to document how to create the Lambda service endpoint
