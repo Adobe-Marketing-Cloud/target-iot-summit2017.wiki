@@ -1,14 +1,16 @@
-##Introduction
+## Introduction
 
 Personalization is everywhere, and with Adobe Target APIs, you can enable a consistent and continuous experience across a wide variety of digital touch-points. In this wiki we will show how Adobe Target can be used to deliver personalization and targeting to any Internet-connected device, such as a Smart Lightbulb, Amazon Echo, TV screen or in-store digital signage. We will cover how you can create a Alexa SkillSet that can interact with the Target Apis.
 
 ## Alexa - from Amazon: Getting the Target Skill going
 
-Alexa, the voice service that powers Amazon Echo, provides capabilities, or skills, that enable customers to interact with devices in a more intuitive way using voice. Examples of Alexa skills include the ability to play music, answer general questions, set an alarm or timer, and more. As a first step visit the [Alexa Skill Set](https://developer.amazon.com/alexa-skills-kit) site and get your developer account going. Next, we will set you up with the instructions to create the Skill for this Tech Session.
+Alexa, the voice service that powers Amazon Echo, provides capabilities, or skills, that enable customers to interact with devices in a more intuitive way using voice. Examples of Alexa skills include the ability to play music, answer general questions, set an alarm or timer, and more. 
+As a first step visit the [Alexa Skill Set](https://developer.amazon.com/alexa-skills-kit) site and get your developer account going. Next, we will set you up with the instructions to create the Skill for this Tech Session.
 
 ## Step by Step guide for Alexa Skill set.
 
 * Step 1: Login to the Amazon dev console
+
 ![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/public/images/grumpy-cat.jpg)
 
 * Step 2: Create a new Skill Set
