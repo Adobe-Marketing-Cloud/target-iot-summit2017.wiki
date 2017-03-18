@@ -11,19 +11,19 @@ As a first step visit the [Alexa Skill Set](https://developer.amazon.com/alexa-s
 
 * Step 1: Login to the Amazon dev console
 
-![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/public/images/grumpy-cat.jpg)
+![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/images/amazon_dev_console.png)
 
 * Step 2: Create a new Skill Set
-![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/public/images/add_new_skill.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/images/add_new_skill.png)
 
 * Step 3: Enter the skill info
-![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/public/images/enter_skill_info.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/images/enter_skill_info.png)
 
 * Step 4: Register the intent schema
-![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/public/images/intent_schema.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/images/intent_schema.png)
 
 Here is what our sample schema looks like:
-<code>
+```
 {
   "intents": [
     {
@@ -62,14 +62,14 @@ Here is what our sample schema looks like:
     }
   ]
 }
-</code>
+```
 
 * Step 5: Set up the Utterances to map the intent to a phrase to trigger it
-![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/public/images/utterances.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/images/utterances.png)
 
 ## 
 
-<code>
+```
 GetContent give me the content
 GetContent what's the content
 GetContent tell me the conent
@@ -85,9 +85,9 @@ Reset flush
 IotSlide show the I O T slide
 IotSlide show an I O T slide
 IotSlide show the slide
-</code>
+```
 
 * Step 6: Create a endpoint like Amazon Lambda that is going to service the actual request
-![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/public/images/service_endpoint.png)
+![](http://adobe-marketing-cloud.github.io/target-iot-summit2017/images/service_endpoint.png)
 
 
